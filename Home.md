@@ -1,1 +1,1 @@
-Welcome to the VRData wiki!
+This wiki documents the data structure and how to update the data.
