@@ -2,8 +2,8 @@ Column names are all caps.
 
 1. FILE_NOTES - Comments that apply to the whole file. Do not repeat down column. One comment per line. Use the following tags at start of comments: @filename (of the data file), @compiler (nwfsc data lead), @details (as needed. can span multiple lines)
 1. ESU - One ESU/DPS per file. Must match against our standard names file.
-1. SPECIES
-1. METHOD - Survey, Model, GSI are common
+1. SPECIES - Chinook, steelhead, chum, coho, sockeye, steelhead; only Chinook is capitalized
+1. METHOD - Survey, Model, GSI, LadderCount are common; leave blank if not applicable
 1. NMFS_POPID
 1. POPULATION_NAME - was also called NWR_POP_NAME, POP_NAME_LONG in prior years
 1. COMMON_POPULATION_NAME - This is the name used in figures and tables
